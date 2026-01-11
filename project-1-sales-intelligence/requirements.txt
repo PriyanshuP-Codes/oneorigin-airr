@@ -1,0 +1,8 @@
+streamlit
+pandas
+requests
+plotly
+pydeck
+supabase
+geopy
+fpdf
